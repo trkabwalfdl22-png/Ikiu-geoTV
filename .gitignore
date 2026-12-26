@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+tmp/
+data/
+.aistudio/
+.DS_Store
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example

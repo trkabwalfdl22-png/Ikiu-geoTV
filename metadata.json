@@ -1,0 +1,6 @@
+{
+  "name": "IKIU GeoTV",
+  "description": "تلویزیون رسمی انجمن علمی زمین‌شناسی دانشگاه بین‌المللی امام خمینی (ره) — پخش زنده زمان‌بندی‌شده، جدول پخش، آرشیو علمی و پنل مدیریت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
